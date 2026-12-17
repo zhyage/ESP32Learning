@@ -30,7 +30,7 @@ void printWeatherInfo(const String& payload){
         Serial.println(payload);
 
         // 解析 JSON 数据
-        DynamicJsonDocument doc(2048);
+        JsonDocument doc;
         DeserializationError error = deserializeJson(doc, payload);
 
         if (error) {
@@ -104,5 +104,6 @@ void loop()
         Serial.printf("HTTP GET failed, error: %s\n", http.errorToString(httpCode).c_str());
         printWeatherInfo(""); // 显示错误信息
     }
+    http.end(); // 释放资源
     delay(10000); 
 }
