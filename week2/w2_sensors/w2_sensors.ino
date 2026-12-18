@@ -3,10 +3,10 @@ const int LIGHT_PIN = 2;    // 光敏模块 AO → GPIO2（ADC1_CH1）
 const int SOIL_PIN  = 10;   // 土壤传感器 AOUT → GPIO10（ADC1_CH9）
 
 // 两点校准值：先看实测 raw，再把实际测到的值填进来（方向按实测，map 支持反向）
-const int LIGHT_DARK_RAW   = 0;      // 遮光时 raw
-const int LIGHT_BRIGHT_RAW = 4095;   // 强光时 raw
-const int SOIL_DRY_RAW     = 4095;   // 空气中 raw
-const int SOIL_WET_RAW     = 0;      // 水中 raw
+const int LIGHT_DARK_RAW   = 863;      // 遮光时 raw
+const int LIGHT_BRIGHT_RAW = 2299;   // 强光时 raw
+const int SOIL_DRY_RAW     = 3880;   // 空气中 raw
+const int SOIL_WET_RAW     = 566;      // 水中 raw
 
 void setup() {
   Serial.begin(115200);
