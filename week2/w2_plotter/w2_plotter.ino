@@ -14,7 +14,7 @@ void loop() {
   int soilValue = analogRead(SOIL_PIN); // 读取土壤湿度传感器的ADC值
 
 
-  Serial.printf("%d\n, %d\n", potValue, soilValue);
+  Serial.printf("%d,%d\n", potValue, soilValue);
 
-  delay(500); // 每500毫秒读取一次
+  delay(50); // 每50毫秒读取一次
 }
